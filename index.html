@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Video Hari Ini</title>
+
+<!-- Preview Threads -->
+<meta property="og:title" content="Video Hari Ini">
+<meta property="og:description" content="Tonton videonya disini">
+<meta property="og:image" content="https://i.imgur.com/8Km9tLL.jpeg">
+<meta property="og:type" content="website">
+
+<style>
+
+body{
+    margin:0;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+.container{
+    position:relative;
+    width:100%;
+    max-width:420px;
+}
+
+video{
+    width:100%;
+    border-radius:12px;
+}
+
+.play-button{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:80px;
+    height:80px;
+    background:rgba(255,255,255,0.85);
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+}
+
+.play-button:after{
+    content:'';
+    border-left:25px solid black;
+    border-top:15px solid transparent;
+    border-bottom:15px solid transparent;
+    margin-left:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Video -->
+<video id="myVideo">
+
+<!-- GANTI LINK VIDEO MP4 -->
+<source src="https://files.catbox.moe/2qm00q.mp4" type="video/mp4">
+
+</video>
+
+<!-- Tombol Play -->
+<div class="play-button" onclick="redirectShopee()"></div>
+
+</div>
+
+<script>
+
+function redirectShopee() {
+
+<!-- GANTI DENGAN LINK AFFILIATE -->
+window.location.href = "https://s.shopee.co.id/9paumE2IG9";
+
+}
+
+</script>
+
+</body>
+</html>
